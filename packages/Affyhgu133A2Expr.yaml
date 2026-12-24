@@ -1,2 +1,3 @@
 name: Affyhgu133A2Expr
 repository: data-experiment
+exemptions: [no_large_files]

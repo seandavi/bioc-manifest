@@ -1,2 +1,3 @@
 name: Neve2006
 repository: data-experiment
+exemptions: [no_large_files]

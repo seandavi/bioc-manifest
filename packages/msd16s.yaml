@@ -1,2 +1,3 @@
 name: msd16s
 repository: data-experiment
+exemptions: [no_large_files]

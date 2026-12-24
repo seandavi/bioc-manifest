@@ -1,2 +1,3 @@
 name: GSE13015
 repository: data-experiment
+exemptions: [no_large_files]

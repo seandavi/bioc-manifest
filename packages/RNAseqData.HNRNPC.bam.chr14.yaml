@@ -1,2 +1,3 @@
 name: RNAseqData.HNRNPC.bam.chr14
 repository: data-experiment
+exemptions: [no_large_files]

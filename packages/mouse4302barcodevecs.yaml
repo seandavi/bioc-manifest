@@ -1,2 +1,3 @@
 name: mouse4302barcodevecs
 repository: data-experiment
+exemptions: [no_large_files]

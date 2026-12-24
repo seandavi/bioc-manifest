@@ -1,2 +1,3 @@
 name: RnBeads.hg38
 repository: data-experiment
+exemptions: [no_large_files]

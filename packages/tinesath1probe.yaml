@@ -1,2 +1,3 @@
 name: tinesath1probe
 repository: data-experiment
+exemptions: [no_large_files]

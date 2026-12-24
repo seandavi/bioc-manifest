@@ -1,2 +1,3 @@
 name: TBX20BamSubset
 repository: data-experiment
+exemptions: [no_large_files]

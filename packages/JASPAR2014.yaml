@@ -1,2 +1,3 @@
 name: JASPAR2014
 repository: data-experiment
+exemptions: [no_large_files]

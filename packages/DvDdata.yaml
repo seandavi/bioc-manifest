@@ -1,2 +1,3 @@
 name: DvDdata
 repository: data-experiment
+exemptions: [no_large_files]

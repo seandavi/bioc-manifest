@@ -1,2 +1,3 @@
 name: SVM2CRMdata
 repository: data-experiment
+exemptions: [no_large_files]

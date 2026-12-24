@@ -1,2 +1,3 @@
 name: RegParallel
 repository: data-experiment
+exemptions: [no_large_files]

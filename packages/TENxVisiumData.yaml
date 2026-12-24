@@ -1,2 +1,3 @@
 name: TENxVisiumData
 repository: data-experiment
+exemptions: [no_large_files]

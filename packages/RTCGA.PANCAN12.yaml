@@ -1,2 +1,3 @@
 name: RTCGA.PANCAN12
 repository: data-experiment
+exemptions: [no_large_files]

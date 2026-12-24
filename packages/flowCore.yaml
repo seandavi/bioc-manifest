@@ -1,3 +1,4 @@
 name: flowCore
 repository: software
+exemptions: [no_large_files]
 tags: [testing]

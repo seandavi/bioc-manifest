@@ -1,2 +1,3 @@
 name: Fletcher2013b
 repository: data-experiment
+exemptions: [no_large_files]
