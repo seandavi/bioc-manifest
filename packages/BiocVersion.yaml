@@ -1,2 +1,3 @@
 name: BiocVersion
 repository: software
+tags: [testing]
