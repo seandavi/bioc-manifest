@@ -1,3 +1,4 @@
 name: faahKO
 repository: data-experiment
 exemptions: [no_large_files]
+tags: [testing]
