@@ -5,9 +5,10 @@ Contributions are accepted under the [Apache License 2.0](LICENSE).
 
 This repo is the trust root for [bioc-build](https://github.com/seandavi/bioc-build):
 the build system will only build a package listed here, under the policy
-recorded here. Nothing in this repo runs code except `scripts/validate.py`,
-which checks that every `packages/*.yaml` entry is well formed. All changes
-are human pull requests, reviewed before merge — there is no automated writer.
+recorded here. `scripts/validate.py` checks that every `packages/*.yaml` entry
+is well formed. All changes to `main` are human pull requests, reviewed before
+merge. The `RELEASE_x_y` branches are generated daily from upstream; don't edit
+them (see [README.md](README.md#mirror-branches)).
 
 - **Add a package:** open a PR adding `packages/<name>.yaml`. See the format
   in [README.md](README.md#entry-format). `scripts/import.py` is how the

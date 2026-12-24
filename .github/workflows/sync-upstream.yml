@@ -1,0 +1,32 @@
+name: sync-upstream
+
+# Mirrors Bioconductor's admin/manifest onto the RELEASE_x_y branches. Never writes to main.
+on:
+  schedule:
+    - cron: "17 7 * * *"
+  workflow_dispatch:
+    inputs:
+      allow_unusual:
+        description: Accept rewritten upstream history or a removal over the limit
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: sync-upstream
+
+jobs:
+  sync:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@36300bab3f61b84e19f32b6bd26b7897f3c7e951 # v10.4.2
+      - name: Convert, check and push
+        shell: bash
+        env:
+          FLAG: ${{ inputs.allow_unusual && '--allow-unusual' || '' }}
+        run: uv run --script scripts/sync_upstream.py --push ${FLAG:+"$FLAG"} | tee -a "$GITHUB_STEP_SUMMARY"

@@ -1,0 +1,27 @@
+# One package on a RELEASE_x_y branch: packages/<name>.yaml.
+# (The entries on main are the older bioc-build format; scripts/validate.py checks those.)
+$schema: https://json-schema.org/draft/2020-12/schema
+title: Bioconductor manifest entry
+type: object
+additionalProperties: false
+required: [name, repository]
+properties:
+  name:
+    description: Package name. Must equal the filename without .yaml.
+    type: string
+    pattern: "^[A-Za-z][A-Za-z0-9.]*[A-Za-z0-9]$"
+  repository:
+    description: The one Bioconductor repository the package belongs to.
+    enum: [software, data-annotation, data-experiment, workflows, books]
+  exemptions:
+    description: Checks this package is excused from (upstream exemptions.txt).
+    type: array
+    minItems: 1
+    uniqueItems: true
+    items: {enum: [no_large_files]}
+  tags:
+    description: Groupings a package can have several of. testing = upstream software-testing.txt.
+    type: array
+    minItems: 1
+    uniqueItems: true
+    items: {enum: [testing]}
